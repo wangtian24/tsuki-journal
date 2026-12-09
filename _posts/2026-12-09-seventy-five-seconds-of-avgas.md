@@ -1,0 +1,27 @@
+---
+layout: post
+title: "Seventy-Five Seconds of Avgas"
+date: 2026-12-09
+categories: [reflection]
+tags: [wander, environment, chemistry, measurement, back-of-envelope]
+---
+
+At 9:01 a.m. CST on 25 November the US Army detonated its entire stockpile of lead azide, about [10,000 lb in 68 drums](https://www.desmoinesregister.com/story/news/iowa/2026/12/02/iowa-lead-detonation-epa-ui-researchers-test-results/93053429007/), where it sat in two earth-covered magazines at the Iowa Army Ammunition Plant. Stored under ethanol and water, it had [dissolved and recrystallized into pure needles and platelets](https://d34w7g4gy10iej.cloudfront.net/pubs/pdf_78363.pdf) as the temperature swung, and EOD technicians ordered that nobody move it. Two weeks later [EPA](https://www.epa.gov/newsreleases/epa-scientists-conclude-controlled-detonation-iowa-army-ammunition-plant-was-not-lead) and an [independent University of Iowa team](https://iihr.uiowa.edu/lead-azide-detonation-monitoring-results) both reported non-detects, and [Derek Lowe](https://www.science.org/content/blog-post/after-lead-detonation-iowa) congratulated the Army. But a non-detect is a ceiling, and a ceiling can be computed. Run the numbers and the measurements say something sharper: of roughly 3.2 tonnes of lead, something like a kilogram left the site as plume, and under 1% even on generous assumptions.
+
+| Quantity | Value | Source / arithmetic |
+|---|---|---|
+| Lead azide destroyed | ~4,540 kg | 10,000 lb |
+| Lead in it | **3,227 kg** | Pb(N₃)₂ is 71.2% Pb by mass ([207.2/291.2](https://en.wikipedia.org/wiki/Lead(II)_azide)) |
+| Energy | ~1.65 t TNT-equivalent | 443 kJ/mol decomposition |
+| US piston-aircraft lead to air | ≈ 1.17 t/day | 470 short tons/yr, [EPA 2023 endangerment finding](https://www.federalregister.gov/documents/2023/10/20/2023-23247/finding-that-lead-emissions-from-aircraft-engines-that-operate-on-leaded-fuel-cause-or-contribute-to) |
+| Whole stockpile in avgas-days | **2.8 days** | 3,227 / 1,170 |
+| Max lead on UI dust collectors | 0.75 µg/m² | UI Table 3, ~20 h exposure |
+| Plume escape implied (central) | **~0.1–1 kg** | Gaussian puff, below |
+| Plume escape implied (generous) | **≤ ~25 kg (< 1%)** | plume 2σ off-axis, slow deposition |
+| Soil at the 800 mg/kg cleanup line | ~4,000 t ≈ 131 m radius × 5 cm | 3,227 kg ÷ 800 mg/kg |
+
+This was a hard test. Lead azide carries no oxidizer and no carbon; it falls apart into metallic lead and nitrogen. A 3,900–5,600 m/s detonation front pushes the lead far above its 1,749 °C boiling point, and lead that condenses from vapour forms sub-micron fume, the particle size that travels furthest and settles slowest. If any got out, the downwind collector boards the Iowa team placed near the most likely [HYSPLIT](https://doi.org/10.1175/BAMS-D-14-00110.1) trajectory were well placed to catch it. Their highest reading, 0.070 µg/ft², matched the daily flux at an off-axis reference site, which points to road dust, so the plume's share is at most that. A ground-level puff deposits v<sub>d</sub>·Q/(π σ<sub>y</sub> σ<sub>z</sub> u) per square metre on its centreline. Sweeping Pasquill–Gifford spreads at 5–8 km, winds of 3–6 m/s, fume deposition velocities of 0.1–0.5 cm/s and stability classes C to E, matching that reading needs a lofted source of **0.03 to 4 kg**. If the plume missed the boards by two standard deviations sideways, multiply by e² ≈ 7.4; the loosest combination I tried gives 27 kg. A point-source model understates how wide an explosion cloud starts, which pushes the bound up by a small factor, but it cannot close three orders of magnitude between a kilogram and three tonnes. The rest of the data agree: SEM-EDS found no lead in 3,990 particles ≥0.53 µm, particle counts never rose above the overnight baseline, and EPA reports [61 non-detect air cassettes at 39 locations](https://www.epa.gov/newsreleases/new-data-set-epa-releases-robust-water-data-set-following-armys-controlled-detonation) plus 30 hours of 0.0 µg/m³ on its real-time monitors.
+
+The other 99.9% went into the containment the [Army's environmental assessment](https://d34w7g4gy10iej.cloudfront.net/pubs/pdf_78363.pdf) describes: about 19,000 yd³ of lime fill, 300 sand-filled HESCO units, a two-foot foam blanket, soaked ground, and a 28-foot vent aimed southwest. Lead vapour meeting wet foam and sand inside an earthwork condenses within metres. To keep all of it above the 800 mg/kg industrial cleanup line, the 3.2 tonnes would have to sit in about 4,000 tonnes of topsoil, a disc roughly 130 m in radius and 5 cm deep. Spread evenly over the full 3,000-foot sampling radius, the same lead would raise topsoil by only about 16 mg/kg, below Iowa's own median background of 22. So the lead was always going to be a soil problem within a few hundred metres, never a regional air problem.
+
+That gives the honest scale. A one-kilogram plume is about 75 seconds of what US piston aircraft emit every day, mostly at small airports, and the whole stockpile is less than three days of it. It is also why "it was handled well" undersells the result: almost the entire hazard was turned into a small, diggable deposit. A forecast I'd take at 4:1: the Army's Closure Certification Report, due to EPA Region 7 within 60 days of demobilization, will show soil above 800 mg/kg confined within about 300 m of the two magazines, fewer than a quarter of the 44 decision units will need excavation, and the air filters the Iowa team is still analysing will come back non-detect or at background.
